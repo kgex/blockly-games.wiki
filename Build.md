@@ -5,15 +5,15 @@ the project in order to make changes.
 
 First, download the source code.  Git is the easiest:
 
-    git clone https://github.com/google/blockly-games.git
+    git clone https://github.com/kgex/blockly-games.git
 
 Or use Subversion:
 
-    svn checkout https://github.com/google/blockly-games
+    svn checkout https://github.com/kgex/blockly-games
 
 Or just download a ZIP:
 
-    https://github.com/google/blockly-games/archive/master.zip
+    https://github.com/kgex/blockly-games/archive/master.zip
 
 ## Get the Dependencies
 
