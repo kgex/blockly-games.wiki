@@ -1,6 +1,28 @@
 Developers of [Blockly Games](https://blockly.games/) need to build
 the project in order to make changes.
 
+## Dev Guide using Github Codespaces
+
+1. Open the github repo in codespaces
+2. Install liveserver from plugins
+3. Install dependencies/setting up the env
+
+```
+sudo apt update
+sudo apt-get install subversion
+make deps
+```
+
+4. Build the entire game for the first time
+```
+make games
+```
+
+5. After making changes to the maze game
+```
+make maze
+```
+
 ## Get the Code
 
 First, download the source code.  Git is the easiest:
